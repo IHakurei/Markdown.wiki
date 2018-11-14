@@ -4,6 +4,6 @@ Armas famosas
 
 | Reales                                                                    | Ficticias     | 
 | -------------------------------------------------------------------       |:-------------:| 
-| [Espadas](https://github.com/IHakurei/Markdown/wiki/Espadas-Reales)       | Espadas       | 
+| [Espadas](https://github.com/IHakurei/Markdown/wiki/Espadas-Reales)       | [Espadas](https://github.com/IHakurei/Markdown/wiki/Espadas-Ficticias)       | 
 | [Arcos](https://github.com/IHakurei/Markdown/wiki/Arcos-Reales)           | [Arcos](https://github.com/IHakurei/Markdown/wiki/Arcos-Ficticios)         |   
-| [Lanzas](https://github.com/IHakurei/Markdown/wiki/Lanzas-Reales)         | Lanzas        |  
+| [Lanzas](https://github.com/IHakurei/Markdown/wiki/Lanzas-Reales)         | [Lanzas](https://github.com/IHakurei/Markdown/wiki/Lanzas-Ficticias)        |  
