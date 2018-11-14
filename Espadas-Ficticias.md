@@ -10,5 +10,8 @@ A continuacion 3 de las espadas ficticias mas famosas
 La espada maestra es la arma mas iconica de la saga [The Legend of Zelda](https://es.wikipedia.org/wiki/The_Legend_of_Zelda)
 y es reconocida por ser el arma que Link, el protagonista de la saga Empuña en casi todas las entregas de esta.
 
+2-Agonia de Escarcha (Frostmourne)
+
+
 
 
